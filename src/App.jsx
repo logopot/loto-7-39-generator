@@ -9,7 +9,6 @@ import HistorySidebar from './components/HistorySidebar';
 import DrawHistoryTable from './components/DrawHistoryTable';
 import NumberFrequencyPanel from './components/NumberFrequencyPanel';
 import Footer from './components/Footer';
-import DisclaimerModal from './components/DisclaimerModal';
 import Pricing from './components/Pricing';
 import CheckoutModal from './components/CheckoutModal';
 import { TOTAL_NUMBERS, generateTicket, generateUniqueNumbers } from './utils/lotoHelpers';
@@ -34,7 +33,6 @@ function App() {
   const [lockedNumbers, setLockedNumbers] = useState(new Set());
   const [isRolling, setIsRolling] = useState(false);
   const [history, setHistory] = useState([]);
-  const [isDisclaimerOpen, setIsDisclaimerOpen] = useState(false);
   const [userTier, setUserTier] = useState(readStoredUserTier);
   const [isPricingOpen, setIsPricingOpen] = useState(false);
   const [checkoutPlan, setCheckoutPlan] = useState(null);
@@ -253,8 +251,7 @@ function App() {
         </div>
       </div>
 
-      <Footer onOpenDisclaimer={() => setIsDisclaimerOpen(true)} />
-      <DisclaimerModal isOpen={isDisclaimerOpen} onClose={() => setIsDisclaimerOpen(false)} />
+      <Footer />
       <Pricing
         isOpen={isPricingOpen}
         onClose={() => setIsPricingOpen(false)}

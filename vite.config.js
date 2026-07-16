@@ -64,10 +64,12 @@ function readJsonBody(req) {
   });
 }
 
-// GOOGLE_SHEET_WEBHOOK_URL is read from the local process env here (e.g. a
-// .env file loaded via a tool like dotenv, or set in the shell) - unset by
-// default locally, which triggers the same mock-success fallback as an
-// unconfigured Cloudflare Pages deployment.
+// Mirrors functions/api/register-beta.js's single global try/catch: every
+// failure mode returns a JSON body describing what went wrong instead of a
+// bare error. GOOGLE_SHEET_WEBHOOK_URL is read from the local process env
+// here (e.g. a .env file loaded via a tool like dotenv, or set in the
+// shell) - unset by default locally, which triggers the same mock-success
+// fallback as an unconfigured Cloudflare Pages deployment.
 function registerBetaApiDevMiddleware() {
   return {
     name: 'register-beta-api-dev-middleware',
@@ -81,29 +83,28 @@ function registerBetaApiDevMiddleware() {
 
         res.setHeader('Content-Type', 'application/json');
 
-        let body;
         try {
-          body = await readJsonBody(req);
-        } catch {
-          res.statusCode = 400;
-          res.end(JSON.stringify({ success: false, error: 'invalid_body' }));
-          return;
-        }
+          const body = await readJsonBody(req);
+          const email = typeof body?.email === 'string' ? body.email.trim() : '';
 
-        const email = typeof body?.email === 'string' ? body.email.trim() : '';
-        if (!isValidEmail(email)) {
-          res.statusCode = 400;
-          res.end(JSON.stringify({ success: false, error: 'invalid_email' }));
-          return;
-        }
+          if (!email) {
+            res.statusCode = 400;
+            res.end(JSON.stringify({ success: false, error: 'E-mail adresa je obavezna.' }));
+            return;
+          }
 
-        try {
+          if (!isValidEmail(email)) {
+            res.statusCode = 400;
+            res.end(JSON.stringify({ success: false, error: 'Unesite ispravnu email adresu.' }));
+            return;
+          }
+
           const result = await registerBeta(email, process.env.GOOGLE_SHEET_WEBHOOK_URL);
           res.end(JSON.stringify(result));
-        } catch (err) {
-          console.error('Failed to forward email to Google Sheet webhook:', err);
-          res.statusCode = 502;
-          res.end(JSON.stringify({ success: false, error: 'webhook_failed' }));
+        } catch (error) {
+          console.error('Crash in register-beta dev middleware:', error);
+          res.statusCode = 500;
+          res.end(JSON.stringify({ success: false, error: `Server Error: ${error.message || error.toString()}` }));
         }
       });
     },

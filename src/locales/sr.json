@@ -103,29 +103,55 @@
   },
   "footer": {
     "tagline": "Srpski Loto 7/39 - Pametno generisanje i napredna statistika.",
+    "privacyLink": "Politika privatnosti",
     "disclaimerLink": "Odricanje od odgovornosti",
     "disclaimerNotice": "Aplikacija je informativnog karaktera i nije zvanično povezana sa Državnom lutrijom Srbije. Podaci se ažuriraju lokalno.",
     "copyright": "© {{year}} Loto Generator. Sva prava zadržana."
   },
-  "disclaimer": {
-    "title": "Odricanje od odgovornosti",
-    "close": "Zatvori",
-    "sections": {
-      "intro": {
-        "title": "Opšte odredbe",
-        "body": "Ova veb aplikacija je nezavisni, informativni i statistički alat namenjen igračima igre na sreću Loto 7 od 39 u Srbiji. Projekat je kreiran u edukativne i zabavne svrhe."
-      },
-      "independence": {
-        "title": "Nezavisnost",
-        "body": "Aplikacija nije zvanično povezana, sponzorisana niti na bilo koji način odobrena od strane Državne lutrije Srbije d.o.o. Svi logotipi, nazivi igara i zvanični podaci pripadaju njihovim isključivim vlasnicima."
-      },
-      "accuracy": {
-        "title": "Tačnost podataka",
-        "body": "Iako se podaci o zvaničnim izvlačenjima redovno ažuriraju i proveravaju, ne možemo garantovati 100% tačnost ili pravovremenost informacija. Pre uplate vaših tiketa, uvek proverite dobitne kombinacije na zvaničnom sajtu Državne lutrije Srbije (lutrija.rs). Autor aplikacije ne snosi odgovornost za eventualne materijalne ili druge gubitke nastale donošenjem odluka na osnovu ovih podataka."
-      },
-      "responsiblePlay": {
-        "title": "Odgovorno igranje",
-        "body": "Generisane kombinacije i statističke procene našeg AI asistenta su isključivo informativne i matematičke prirode i ne garantuju dobitak. Igre na sreću mogu izazvati zavisnost. Igrajte odgovorno i u granicama svojih finansijskih mogućnosti."
+  "legal": {
+    "backLink": "Nazad na početnu",
+    "termsNote": "Unošenjem e-mail adrese slažete se sa našom {{privacyLink}}.",
+    "privacyLinkText": "Politikom privatnosti",
+    "privacy": {
+      "title": "Politika privatnosti",
+      "sections": {
+        "purpose": {
+          "title": "Koje podatke prikupljamo i zašto",
+          "body": "Prikupljamo isključivo vašu email adresu, i to samo kada se dobrovoljno prijavite za Zatvorenu Betu. Ovaj podatak koristimo isključivo da vam omogućimo rani pristup Premium funkcijama i da vas obavestimo o novostima u vezi sa aplikacijom. Ne prikupljamo ime, lozinku, brojeve tiketa niti bilo koji drugi lični podatak."
+        },
+        "technicalFlow": {
+          "title": "Kako obrađujemo vaše podatke",
+          "body": "Kada pošaljete email kroz formu za prijavu, on se prosleđuje putem naše Cloudflare Pages Functions serverske funkcije direktno ka privatnom Google Sheets dokumentu (preko Google Apps Script veb-servisa) u kom vodimo evidenciju prijavljenih korisnika. Vaš email se ne skladišti ni u jednoj drugoj bazi podataka, ne prodajemo ga i ne delimo sa trećim licima u marketinške svrhe."
+        },
+        "localStorage": {
+          "title": "Lokalno čuvanje statusa naloga",
+          "body": "Nakon uspešne prijave za Betu, u vašem pregledaču lokalno (u localStorage-u, pod ključem userTier sa vrednošću \"premium\") čuvamo samo informaciju da imate otključan Premium pristup. Ne kreiramo nalog niti lozinku - ovaj podatak postoji isključivo na vašem uređaju, u vašem pregledaču, i ne šalje se nikome. Brisanjem podataka pregledača (cookies/site data) ova oznaka se briše, a pristup se vraća na besplatan nivo."
+        },
+        "userRights": {
+          "title": "Vaša prava",
+          "body": "U svakom trenutku možete zatražiti da trajno obrišemo vašu email adresu iz naše evidencije prijavljenih korisnika. Kontaktirajte nas sa istom email adresom kojom ste se prijavili i vaš zahtev za brisanje podataka ćemo obraditi u najkraćem mogućem roku."
+        }
+      }
+    },
+    "disclaimer": {
+      "title": "Odricanje od odgovornosti",
+      "sections": {
+        "intro": {
+          "title": "Opšte odredbe",
+          "body": "Ova veb aplikacija je nezavisni, informativni i statistički alat namenjen igračima igre na sreću Loto 7 od 39 u Srbiji. Projekat je kreiran u edukativne i zabavne svrhe."
+        },
+        "independence": {
+          "title": "Nezavisnost",
+          "body": "Aplikacija nije zvanično povezana, sponzorisana niti na bilo koji način odobrena od strane Državne lutrije Srbije d.o.o. Svi logotipi, nazivi igara i zvanični podaci pripadaju njihovim isključivim vlasnicima."
+        },
+        "accuracy": {
+          "title": "Tačnost podataka",
+          "body": "Iako se podaci o zvaničnim izvlačenjima redovno ažuriraju i proveravaju, ne možemo garantovati 100% tačnost ili pravovremenost informacija. Pre uplate vaših tiketa, uvek proverite dobitne kombinacije na zvaničnom sajtu Državne lutrije Srbije (lutrija.rs). Autor aplikacije ne snosi odgovornost za eventualne materijalne ili druge gubitke nastale donošenjem odluka na osnovu ovih podataka."
+        },
+        "responsiblePlay": {
+          "title": "Odgovorno igranje",
+          "body": "Generisane kombinacije, AI Analiza Tiketa i statistika vrućih/hladnih brojeva su isključivo informativne, zabavne i matematičke prirode i ne garantuju dobitak. Aplikacija ne snosi nikakvu finansijsku niti pravnu odgovornost za stvarne uplate tiketa zasnovane na ovim procenama. Igre na sreću mogu izazvati zavisnost. Igrajte odgovorno i u granicama svojih finansijskih mogućnosti."
+        }
       }
     }
   },
@@ -192,7 +218,6 @@
     "genericError": "Nešto nije u redu. Pokušajte ponovo.",
     "successTitle": "Prijava uspešna!",
     "successMessage": "Premium pristup je aktiviran na ovom uređaju. Hvala što ste deo Zatvorene Bete!",
-    "startPlayingButton": "Započni igru",
-    "privacyNote": "Vaš email koristimo isključivo za obaveštenja o beta programu. Ne šaljemo spam."
+    "startPlayingButton": "Započni igru"
   }
 }

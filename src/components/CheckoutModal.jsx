@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Check, Mail, Rocket, X } from 'lucide-react';
 import { useTranslation } from '../utils/i18n';
+import { Link } from '../utils/router';
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -33,6 +34,8 @@ export default function CheckoutModal({ isOpen, onClose, plan, onSignupSuccess }
   }, [isOpen]);
 
   if (!isOpen || !plan) return null;
+
+  const [termsPrefix, termsSuffix] = t('legal.termsNote').split('{{privacyLink}}');
 
   const handleSubmit = async (event) => {
     event.preventDefault();
@@ -152,7 +155,18 @@ export default function CheckoutModal({ isOpen, onClose, plan, onSignupSuccess }
               </button>
             </form>
 
-            <p className="mt-4 text-center text-[11px] leading-relaxed text-slate-400">{t('checkout.privacyNote')}</p>
+            <p className="mt-4 text-center text-[11px] leading-relaxed text-slate-400">
+              {termsPrefix}
+              <Link
+                to="/privacy"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-slate-500 underline decoration-slate-300 underline-offset-2 transition-colors hover:text-indigo-600 hover:decoration-indigo-400"
+              >
+                {t('legal.privacyLinkText')}
+              </Link>
+              {termsSuffix}
+            </p>
           </>
         )}
       </div>

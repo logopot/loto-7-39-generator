@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 
-// Official draw history now lives server-side (api/history.js) instead of
-// being statically bundled - the API slices it down to the last 10 draws
-// for free-tier users so the full dataset never reaches their browser.
+// Official draw history now lives server-side (functions/api/history.js)
+// instead of being statically bundled - the API slices it down to the last
+// 10 draws for free-tier users so the full dataset never reaches their browser.
 export function useOfficialHistory(userTier) {
   const [draws, setDraws] = useState([]);
   const [total, setTotal] = useState(0);
