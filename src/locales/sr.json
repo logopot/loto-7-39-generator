@@ -1,0 +1,198 @@
+{
+  "header": {
+    "title": "Loto 7/39 Generator",
+    "subtitle": "Pametno generisanje srećnih brojeva"
+  },
+  "actions": {
+    "generate": "Generiši",
+    "generating": "Generisanje...",
+    "reset": "Resetuj"
+  },
+  "grid": {
+    "title": "Izaberi i zaključaj brojeve",
+    "lockedCount": "{{locked}}/{{total}} zaključano"
+  },
+  "stats": {
+    "title": "Statistika tiketa",
+    "sumLabel": "Zbir brojeva",
+    "sumExplanation": "Kada saberete svih 7 brojeva na tiketu, njihov zbir najčešće iznosi između 130 i 150. Kombinacije sa ekstremno malim zbirom (npr. 1, 2, 3...) ili prevelikim zbirom (33, 34...) se istorijski izuzetno retko izvlače. Ciljajte zlatnu sredinu!",
+    "parityLabel": "Parno / Neparno",
+    "parityExplanation": "Ubedljivo najviše izvlačenja ima balansiran odnos: 4 parna i 3 neparna broja (ili obrnuto). Tiketi na kojima su svi brojevi samo parni ili samo neparni imaju manje od 1% šanse za dobitak.",
+    "lowHighLabel": "Nisko (1-19) / Visoko (20-39)",
+    "rangeLabel": "Raspon",
+    "helpAria": "Saznaj više o metrici: {{label}}",
+    "helpTitle": "Saznaj više",
+    "emptyValue": "—"
+  },
+  "aiAdvisor": {
+    "title": "AI Analiza Tiketa",
+    "scoreSuffix": "poena",
+    "idleMessage": "Generišite ili zaključajte svih 7 brojeva da biste dobili AI procenu tiketa.",
+    "premiumBadge": "AI Procena: Odlična kombinacija",
+    "solidBadge": "AI Procena: Solidan izbor",
+    "riskyBadge": "AI Procena: Rizičan tiket",
+    "premiumMessage": "Ova kombinacija savršeno prati istorijske i statističke šablone učestanosti. Srećno!",
+    "overlapMessage": "Rizičan tiket! Ova kombinacija se preklapa u čak {{count}} brojeva sa istorijskim izvlačenjem iz kola {{round}} ({{date}}). Istorija se retko ponavlja u ovom obimu.",
+    "solidGoodMessage": "Kombinacija je dobra i potpuno realna za izvlačenje.",
+    "solidIssueMessage": "Kombinacija je dobra, ali pripazite: {{issue}}.",
+    "regenerate": "Generiši ponovo",
+    "breakdown": {
+      "sum": "Zbir",
+      "parity": "Parno/Neparno",
+      "consecutive": "Uzastopni",
+      "lastDigit": "Cifre"
+    },
+    "solidIssues": {
+      "sum": "zbir brojeva je malo izvan zlatne sredine",
+      "parity": "imate blago previše parnih ili neparnih brojeva",
+      "consecutive": "raspored uzastopnih brojeva nije idealan",
+      "lastDigit": "nekoliko brojeva deli istu poslednju cifru"
+    },
+    "riskyIssues": {
+      "sum": "Zbir brojeva je statistički previše ekstreman za realnu kombinaciju.",
+      "parity": "Imate previše brojeva iste parnosti (samo parnih ili samo neparnih).",
+      "consecutive": "Izbegavajte igranje više od 3 uzastopna broja.",
+      "lastDigit": "Izbegavajte nagomilavanje istih poslednjih cifara."
+    }
+  },
+  "ticketHistory": {
+    "title": "Istorija tiketa",
+    "clearAria": "Obriši istoriju",
+    "empty": "Još uvek nema generisanih tiketa."
+  },
+  "globalStats": {
+    "title": "Statistika izvučenih brojeva",
+    "empty": "Nema podataka za analizu. Pokrenite {{command}}.",
+    "loading": "Učitavanje statistike...",
+    "roundsLabel": "kola",
+    "averageSumLabel": "prosečan zbir",
+    "parityLabel": "parno / neparno",
+    "hotTitle": "Vrući brojevi",
+    "hotExplanation": "Brojevi koji su u punom zamahu i najčešće izvučeni u poslednje vreme. Mnogi igrači prate ovaj trend i igraju na njih jer ih \"hoće karta\".",
+    "coldTitle": "Hladni brojevi",
+    "coldExplanation": "Brojevi koji već dugo nisu izašli iz bubnja. Prema zakonu verovatnoće, što duže neki broj pauzira, to je bliži trenutak kada će ponovo biti izvučen.",
+    "helpAria": "Saznaj više o: {{title}}",
+    "helpTitle": "Saznaj više"
+  },
+  "officialDraws": {
+    "title": "Zvanična izvlačenja",
+    "roundCount": "{{count}} kola",
+    "empty": "Nema preuzetih rezultata. Pokrenite {{command}}.",
+    "loading": "Učitavanje izvlačenja...",
+    "upsellMessage": "Otključajte kompletnu istoriju i statistiku za više od 2 godine unazad",
+    "upsellCta": "Postani Premium",
+    "roundBadge": "Kolo {{round}}",
+    "detailsToggle": "Detalji kola",
+    "plusLabel": "Plus",
+    "jokerLabel": "Joker: {{number}}",
+    "prizeStructureTitle": "Struktura dobitaka",
+    "prizeStructureUnavailable": "Struktura dobitaka nije dostupna za ovo kolo.",
+    "tabs": {
+      "loto": "Loto 7/39",
+      "joker": "Joker"
+    },
+    "table": {
+      "hits": "Pogodaka",
+      "winners": "Broj Dobitnika",
+      "amount": "Iznos Dobitka"
+    },
+    "jackpotNotWon": "Sedmica nije izvučena",
+    "jokerJackpotNotWon": "Šestica nije izvučena",
+    "hitsLabelSingular": "{{count}} pogotka",
+    "hitsLabelPlural": "{{count}} pogodaka"
+  },
+  "footer": {
+    "tagline": "Srpski Loto 7/39 - Pametno generisanje i napredna statistika.",
+    "disclaimerLink": "Odricanje od odgovornosti",
+    "disclaimerNotice": "Aplikacija je informativnog karaktera i nije zvanično povezana sa Državnom lutrijom Srbije. Podaci se ažuriraju lokalno.",
+    "copyright": "© {{year}} Loto Generator. Sva prava zadržana."
+  },
+  "disclaimer": {
+    "title": "Odricanje od odgovornosti",
+    "close": "Zatvori",
+    "sections": {
+      "intro": {
+        "title": "Opšte odredbe",
+        "body": "Ova veb aplikacija je nezavisni, informativni i statistički alat namenjen igračima igre na sreću Loto 7 od 39 u Srbiji. Projekat je kreiran u edukativne i zabavne svrhe."
+      },
+      "independence": {
+        "title": "Nezavisnost",
+        "body": "Aplikacija nije zvanično povezana, sponzorisana niti na bilo koji način odobrena od strane Državne lutrije Srbije d.o.o. Svi logotipi, nazivi igara i zvanični podaci pripadaju njihovim isključivim vlasnicima."
+      },
+      "accuracy": {
+        "title": "Tačnost podataka",
+        "body": "Iako se podaci o zvaničnim izvlačenjima redovno ažuriraju i proveravaju, ne možemo garantovati 100% tačnost ili pravovremenost informacija. Pre uplate vaših tiketa, uvek proverite dobitne kombinacije na zvaničnom sajtu Državne lutrije Srbije (lutrija.rs). Autor aplikacije ne snosi odgovornost za eventualne materijalne ili druge gubitke nastale donošenjem odluka na osnovu ovih podataka."
+      },
+      "responsiblePlay": {
+        "title": "Odgovorno igranje",
+        "body": "Generisane kombinacije i statističke procene našeg AI asistenta su isključivo informativne i matematičke prirode i ne garantuju dobitak. Igre na sreću mogu izazvati zavisnost. Igrajte odgovorno i u granicama svojih finansijskih mogućnosti."
+      }
+    }
+  },
+  "paywall": {
+    "unlockCta": "Otključaj uz Premium"
+  },
+  "pricing": {
+    "title": "Izaberite svoj plan",
+    "subtitle": "Otključajte AI analizu tiketa i naprednu statistiku izvučenih brojeva uz Premium ili Pro paket.",
+    "close": "Zatvori",
+    "perMonth": "/mesec",
+    "tiers": {
+      "free": {
+        "name": "Besplatno",
+        "price": "0 RSD",
+        "cta": "Vaš trenutni plan",
+        "features": [
+          "Generisanje i zaključavanje brojeva",
+          "Interaktivna mreža 1-39",
+          "Osnovna statistika tiketa",
+          "Istorija zvaničnih izvlačenja"
+        ]
+      },
+      "premium": {
+        "name": "AI Premium",
+        "price": "490 RSD",
+        "badge": "Najpopularnije",
+        "cta": "Izaberi Premium",
+        "features": [
+          "Sve iz Besplatnog plana",
+          "AI Analiza Tiketa sa detaljnom procenom",
+          "Statistika izvučenih brojeva (vrući i hladni brojevi)",
+          "Prioritetna podrška"
+        ]
+      },
+      "pro": {
+        "name": "Pro / Sindikat",
+        "price": "990 RSD",
+        "cta": "Izaberi Pro",
+        "features": [
+          "Sve iz Premium plana",
+          "Napredna statistika za sindikate",
+          "Neograničena istorija tiketa",
+          "Rani pristup novim funkcijama"
+        ]
+      }
+    },
+    "currentPlanBadge": "Trenutni plan"
+  },
+  "checkout": {
+    "title": "Zatvorena Beta je u toku! 🚀",
+    "close": "Zatvori",
+    "subtitle": "Trenutno poliramo algoritme i testiramo platformu. Postani naš Early Bird tester i besplatno otključaj sve Premium funkcije.",
+    "benefits": [
+      "Pristup istoriji izvlačenja dužoj od 2 godine",
+      "Vrući i hladni brojevi (Statistika izvučenih brojeva)",
+      "AI Analiza Tiketa"
+    ],
+    "emailLabel": "Email adresa",
+    "emailPlaceholder": "vasa@email.com",
+    "submitButton": "Otključaj Premium besplatno",
+    "submittingButton": "Prijavljivanje...",
+    "invalidEmail": "Unesite ispravnu email adresu.",
+    "genericError": "Nešto nije u redu. Pokušajte ponovo.",
+    "successTitle": "Prijava uspešna!",
+    "successMessage": "Premium pristup je aktiviran na ovom uređaju. Hvala što ste deo Zatvorene Bete!",
+    "startPlayingButton": "Započni igru",
+    "privacyNote": "Vaš email koristimo isključivo za obaveštenja o beta programu. Ne šaljemo spam."
+  }
+}
